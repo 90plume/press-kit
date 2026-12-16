@@ -13,9 +13,9 @@
 # =====================================================================
 
 artista:
-  nombre: "NOMBRE ARTÍSTICO"
+  nombre: "Marco Villa"
   # Frase corta que aparece en la portada
-  lema: "DJ · Productor · Live act"
+  lema: "DJ · Producer"
   # Foto grande de la portada (o deja vacío y usa video_portada)
   foto_portada: media/fotos/portada.svg
   # Opcional: un video .mp4 de fondo en la portada (se reproduce sin sonido)
