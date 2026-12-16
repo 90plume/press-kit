@@ -1,0 +1,229 @@
+# =====================================================================
+#  CONTENIDO DE TU WEB
+#  Este es el ÚNICO archivo que necesitas editar para cambiar textos,
+#  links, fotos, música, videos y fechas.
+#
+#  Reglas básicas (YAML):
+#   - Respeta los espacios al inicio de cada línea (usa espacios, no tabs).
+#   - Cada elemento de una lista empieza con "- ".
+#   - Si un texto tiene dos puntos ( : ) o empieza con #, ponlo entre comillas.
+#   - Para ocultar una sección, pon  mostrar: false
+#   - Las rutas a archivos son relativas a la carpeta del sitio,
+#     por ejemplo: media/fotos/foto1.jpg
+# =====================================================================
+
+artista:
+  nombre: "NOMBRE ARTÍSTICO"
+  # Frase corta que aparece en la portada
+  lema: "DJ · Productor · Live act"
+  # Foto grande de la portada (o deja vacío y usa video_portada)
+  foto_portada: media/fotos/portada.svg
+  # Opcional: un video .mp4 de fondo en la portada (se reproduce sin sonido)
+  video_portada: ""
+  # Logo opcional para la barra de navegación (si está vacío, se usa el nombre)
+  logo: ""
+  # Descripción para Google y para cuando compartes el link
+  descripcion_seo: "Press kit oficial: música, fechas, fotos y contacto de booking."
+  # Color de acento (botones, detalles). Formato hexadecimal.
+  color_acento: "#e5ff3d"
+
+# Botones grandes de la portada
+botones_portada:
+  - texto: "Escuchar"
+    link: "#musica"
+  - texto: "Booking"
+    link: "#contacto"
+
+# ---------------------------------------------------------------------
+#  REDES SOCIALES  (aparecen en la portada y el pie de página)
+#  Redes reconocidas con icono: spotify, soundcloud, instagram, youtube,
+#  tiktok, beatport, apple, bandcamp, facebook, x, residentadvisor, mixcloud
+#  Borra las que no uses.
+# ---------------------------------------------------------------------
+redes:
+  - red: spotify
+    link: "https://open.spotify.com/"
+  - red: soundcloud
+    link: "https://soundcloud.com/"
+  - red: instagram
+    link: "https://instagram.com/"
+  - red: youtube
+    link: "https://youtube.com/"
+  - red: beatport
+    link: "https://www.beatport.com/"
+  - red: residentadvisor
+    link: "https://ra.co/"
+
+# ---------------------------------------------------------------------
+#  FECHAS / TOUR
+#  estado puede ser: entradas | agotado | gratis | (vacío)
+#  Las fechas que ya pasaron se ocultan solas (fecha en formato AAAA-MM-DD).
+# ---------------------------------------------------------------------
+fechas:
+  mostrar: true
+  titulo: "Tour"
+  link_todas: ""          # p. ej. tu página de Resident Advisor o Bandsintown
+  lista:
+    - fecha: 2027-01-20
+      ciudad: "Ciudad, País"
+      evento: "NOMBRE DEL EVENTO"
+      lugar: "Club / Festival"
+      estado: entradas
+      link: "https://"
+    - fecha: 2027-02-14
+      ciudad: "Ciudad, País"
+      evento: "OTRO EVENTO"
+      lugar: "Venue"
+      estado: agotado
+      link: ""
+
+# ---------------------------------------------------------------------
+#  MÚSICA
+# ---------------------------------------------------------------------
+musica:
+  mostrar: true
+  titulo: "Música"
+  # Dato destacado (opcional), p. ej. oyentes mensuales
+  dato_destacado: "+10K oyentes mensuales"
+  # Sellos discográficos / clubes donde has tocado (logos en media/logos/)
+  sellos:
+    - nombre: "Sello 1"
+      logo: ""            # p. ej. media/logos/sello1.png  (si vacío, se muestra el nombre)
+    - nombre: "Sello 2"
+      logo: ""
+    - nombre: "Sello 3"
+      logo: ""
+  # Tus lanzamientos. Puedes poner los links que quieras en "links".
+  lanzamientos:
+    - titulo: "Nombre del EP"
+      tipo: "EP"
+      año: 2026
+      sello: "Sello 1"
+      portada: media/portadas/portada-1.svg
+      # Opcional: un audio corto para escuchar en la web (mp3 en media/audio/)
+      audio: ""
+      links:
+        - texto: "Spotify"
+          link: "https://open.spotify.com/"
+        - texto: "Beatport"
+          link: "https://www.beatport.com/"
+    - titulo: "Nombre del single"
+      tipo: "Single"
+      año: 2025
+      sello: "Sello 2"
+      portada: media/portadas/portada-2.svg
+      audio: ""
+      links:
+        - texto: "Spotify"
+          link: "https://open.spotify.com/"
+    - titulo: "Remix"
+      tipo: "Remix"
+      año: 2025
+      sello: "Sello 3"
+      portada: media/portadas/portada-3.svg
+      audio: ""
+      links:
+        - texto: "SoundCloud"
+          link: "https://soundcloud.com/"
+  # Reproductor incrustado opcional: pega el link de una canción, álbum
+  # o playlist de Spotify, o de una pista/playlist de SoundCloud.
+  reproductor: ""
+
+# ---------------------------------------------------------------------
+#  LIVE SETS
+#  link: YouTube, SoundCloud, Mixcloud... Si es YouTube se reproduce aquí mismo.
+# ---------------------------------------------------------------------
+live_sets:
+  mostrar: true
+  titulo: "Live sets"
+  lista:
+    - titulo: "NOMBRE DEL CLUB"
+      año: 2026
+      imagen: media/fotos/set-1.svg
+      link: "https://www.youtube.com/watch?v=XXXXXXXXXXX"
+    - titulo: "FESTIVAL"
+      año: 2025
+      imagen: media/fotos/set-2.svg
+      link: "https://soundcloud.com/"
+
+# ---------------------------------------------------------------------
+#  BIO
+# ---------------------------------------------------------------------
+bio:
+  mostrar: true
+  titulo: "Bio"
+  foto: media/fotos/bio.svg
+  # Usa una línea en blanco para separar párrafos
+  texto: |
+    Escribe aquí tu biografía. Cuenta quién eres, de dónde vienes, tu sonido y
+    los hitos más importantes de tu carrera.
+
+    Segundo párrafo: lanzamientos destacados, clubes y festivales donde has
+    tocado, artistas con los que has compartido cabina.
+  # Archivos descargables relacionados con la bio (PDF en media/prensa/)
+  descargas:
+    - texto: "Descargar press kit (PDF)"
+      archivo: ""         # p. ej. media/prensa/press-kit.pdf
+    - texto: "Rider técnico (PDF)"
+      archivo: ""
+
+# ---------------------------------------------------------------------
+#  VIDEOS  (YouTube o Vimeo, o un .mp4 propio en media/videos/)
+# ---------------------------------------------------------------------
+videos:
+  mostrar: true
+  titulo: "Videos"
+  lista:
+    - titulo: "Aftermovie"
+      link: "https://www.youtube.com/watch?v=XXXXXXXXXXX"
+
+# ---------------------------------------------------------------------
+#  MULTIMEDIA / FOTOS DE PRENSA
+#  Sube las fotos a media/fotos/ y añádelas aquí. Se pueden descargar.
+# ---------------------------------------------------------------------
+multimedia:
+  mostrar: true
+  titulo: "Multimedia"
+  texto: "Fotos en alta resolución para prensa y promotores. Haz clic para ver y descargar."
+  # Link opcional a una carpeta con todo (Google Drive, Dropbox, WeTransfer...)
+  link_carpeta: ""
+  fotos:
+    - archivo: media/fotos/foto-1.svg
+      credito: "Foto: Nombre del fotógrafo"
+    - archivo: media/fotos/foto-2.svg
+      credito: ""
+    - archivo: media/fotos/foto-3.svg
+      credito: ""
+    - archivo: media/fotos/foto-4.svg
+      credito: ""
+
+# ---------------------------------------------------------------------
+#  PRENSA  (citas y artículos)
+# ---------------------------------------------------------------------
+prensa:
+  mostrar: true
+  titulo: "Prensa"
+  citas:
+    - texto: "Una cita destacada de un medio o artista sobre tu música."
+      fuente: "Nombre del medio"
+  articulos:
+    - titulo: "Título de la entrevista o reseña"
+      medio: "Medio"
+      link: "https://"
+
+# ---------------------------------------------------------------------
+#  CONTACTO
+# ---------------------------------------------------------------------
+contacto:
+  mostrar: true
+  titulo: "Contacto"
+  lista:
+    - rol: "Booking"
+      nombre: "Agencia / Nombre"
+      email: "booking@tudominio.com"
+    - rol: "Management"
+      nombre: "Nombre"
+      email: "management@tudominio.com"
+    - rol: "Prensa"
+      nombre: ""
+      email: "press@tudominio.com"

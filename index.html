@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Press kit</title>
+  <meta name="description" content="">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/estilo.css">
+</head>
+<body>
+  <!-- No hace falta editar este archivo: todo el contenido está en contenido.yml -->
+  <nav class="nav" id="nav">
+    <a class="nav__marca" href="#inicio" id="nav-marca"></a>
+    <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+    <ul class="nav__links" id="nav-links"></ul>
+  </nav>
+
+  <header class="hero" id="inicio">
+    <div class="hero__media" id="hero-media"></div>
+    <div class="hero__contenido">
+      <h1 class="hero__nombre" id="hero-nombre"></h1>
+      <p class="hero__lema" id="hero-lema"></p>
+      <div class="hero__botones" id="hero-botones"></div>
+    </div>
+    <div class="hero__redes redes" id="hero-redes"></div>
+  </header>
+
+  <main id="secciones"></main>
+
+  <footer class="pie">
+    <div class="redes" id="pie-redes"></div>
+    <p id="pie-texto"></p>
+  </footer>
+
+  <div class="visor" id="visor" hidden>
+    <button class="visor__cerrar" id="visor-cerrar" aria-label="Cerrar">×</button>
+    <div class="visor__contenido" id="visor-contenido"></div>
+  </div>
+
+  <noscript><p style="padding:2rem;color:#fff">Activa JavaScript para ver esta página.</p></noscript>
+  <script src="assets/js/vendor/js-yaml.min.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
